@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  
+  <defs>
+    <linearGradient id="bgGrad_sq_symbol_only_sunset_512_gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#130B24"/>
+      <stop offset="100%" stop-color="#2A1038"/>
+    </linearGradient>
+    <radialGradient id="screenGlow_sq_symbol_only_sunset_512_gradient" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#1E1136"/>
+      <stop offset="100%" stop-color="#130B24"/>
+    </radialGradient>
+    <linearGradient id="frameGrad_sq_symbol_only_sunset_512_gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F43F5E"/><stop offset="33%" stop-color="#FB923C"/><stop offset="67%" stop-color="#FACC15"/><stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="playGrad_sq_symbol_only_sunset_512_gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FEF08A"/><stop offset="50%" stop-color="#FB923C"/><stop offset="100%" stop-color="#F43F5E"/>
+    </linearGradient>
+  </defs>
+  
+  <rect width="512" height="512" fill="url(#bgGrad_sq_symbol_only_sunset_512_gradient)"/>
+  <circle cx="81.9" cy="92.2" r="215.0" fill="#F43F5E" opacity="0.14"/>
+  <circle cx="440.3" cy="430.1" r="230.4" fill="#FACC15" opacity="0.16"/>
+  
+  <g transform="translate(87.04, 132.19) scale(0.72828)">
+    <rect x="0" y="0" width="464" height="340" rx="68" fill="url(#screenGlow_sq_symbol_only_sunset_512_gradient)" stroke="url(#frameGrad_sq_symbol_only_sunset_512_gradient)" stroke-width="34"/>
+    <ellipse cx="145" cy="95" rx="120" ry="65" fill="#F43F5E" opacity="0.16"/>
+    <ellipse cx="330" cy="255" rx="115" ry="60" fill="#FACC15" opacity="0.18"/>
+    <polygon points="184,84 330,170 184,256" fill="url(#playGrad_sq_symbol_only_sunset_512_gradient)" stroke="url(#playGrad_sq_symbol_only_sunset_512_gradient)" stroke-width="20" stroke-linejoin="round"/>
+  </g>
+  
+  
+</svg>
